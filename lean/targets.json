@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001356-A7B5-TriangleGoodnessMaximalGraphRatioBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0aecd8e863c04f417d240a76953983d57966e0e8cd34ed97d16ddb902a21f325",
+      "source": {
+        "revision": "b1c6ae73978b23ebdcbaeb72bd4c57f2f8af4227",
+        "path": "README.md",
+        "sha256": "015a9e74a67f1083e613d091c12e7bf7b269706ec465365cd7fb1f49ef7f7c77",
+        "authors": [
+          "Stephan Brandt",
+          "Gunnar Brinkmann",
+          "Thomas Harmuth"
+        ],
+        "locator": "Section 3, printed page 7, Problem 2, second sentence. The preceding paragraph defines the minimum over edge-maximal graphs.",
+        "prior_credit": "Brandt, Brinkmann and Harmuth introduced the minimum for edge-maximal graphs and asked the ratio question in Problem 2."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge2$, does $$\\frac{h(n)}{F(n)}\\ge\\frac{f(n)}{h(n)}$$ hold?",
+          "title": "The ratio inequality among three triangle-goodness extrema",
+          "value": "Specifies the proposed inequality among the universal threshold, the minimum for edge-maximal graphs, and the existential maximum."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge2$，是否都有 $$\\frac{h(n)}{F(n)}\\ge\\frac{f(n)}{h(n)}\\,?$$",
+          "title": "三角形良图三个极值量的比值不等式",
+          "value": "明确比较全称阈值、边极大良图的最小边数以及存在性最大值的比值不等式。"
+        }
+      }
+    }
+  }
 }
